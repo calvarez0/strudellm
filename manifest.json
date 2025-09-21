@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Strudel AI Assistant",
+  "version": "1.0",
+  "description": "AI-powered music generation assistant for Strudel REPL",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://strudel.cc/*",
+    "https://*.strudel.cc/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://strudel.cc/*", "https://*.strudel.cc/*"],
+      "js": ["content.js"],
+      "css": ["sidebar.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["sidebar.html", "sidebar.js"],
+      "matches": ["https://strudel.cc/*", "https://*.strudel.cc/*"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Strudel AI Assistant"
+  }
+}

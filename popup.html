@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Strudel AI Assistant</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <div class="header">
+            <h1>🎵 Strudel AI</h1>
+            <p>AI-powered music generation for Strudel</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h3>API Configuration</h3>
+                <div class="input-group">
+                    <label for="apiKey">Gemini API Key:</label>
+                    <div class="input-wrapper">
+                        <input 
+                            type="password" 
+                            id="apiKey" 
+                            placeholder="Enter your Gemini API key"
+                            autocomplete="off">
+                        <button id="toggleApiKey" class="toggle-btn" title="Show/Hide API Key">👁</button>
+                    </div>
+                    <small class="help-text">
+                        Get your API key from <a href="https://ai.google.dev/" target="_blank">Google AI Studio</a>
+                    </small>
+                </div>
+                <button id="saveApiKey" class="save-btn">Save API Key</button>
+            </div>
+            
+            <div class="section">
+                <h3>How to Use</h3>
+                <ol class="instructions">
+                    <li>Navigate to <a href="https://strudel.cc" target="_blank">strudel.cc</a></li>
+                    <li>Click the 🎵 button to open the AI assistant</li>
+                    <li>Describe the music you want to create</li>
+                    <li>Click "Apply to Strudel" to add the code</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h3>Status</h3>
+                <div class="status-indicator">
+                    <span class="status-dot" id="statusDot"></span>
+                    <span id="statusText">Checking configuration...</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Made with ❤️ for the Strudel community</p>
+            <div class="links">
+                <a href="https://strudel.cc/learn/" target="_blank">Learn Strudel</a>
+                <span>•</span>
+                <a href="https://github.com/tidalcycles/strudel" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

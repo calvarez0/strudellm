@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Strudel AI Assistant</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+    <div class="sidebar-container">
+        <div class="sidebar-header">
+            <h3>🎵 Strudel AI Assistant</h3>
+            <button class="close-btn" id="closeSidebar">×</button>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message assistant">
+                    <div class="message-content">
+                        Hi! I'm your Strudel AI assistant. Describe the music you want to create and I'll generate Strudel code for you!
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="input-container">
+            <div class="input-wrapper">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="Describe the music you want to make..." 
+                    rows="3"></textarea>
+                <button id="sendButton" disabled>
+                    <span class="send-icon">→</span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="status-bar">
+            <div class="api-status" id="apiStatus">
+                <span class="status-indicator"></span>
+                <span class="status-text">Ready</span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="sidebar.js"></script>
+</body>
+</html>
